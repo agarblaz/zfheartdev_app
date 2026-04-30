@@ -1,0 +1,9 @@
+﻿Dataset;Stage;Age;Tissue;Platform;Library;Length;Sample number;Pool;Reference
+E-MTAB-10860;Larvae;5 dpf;Whole heart;NovaSeq 6000;Paired End;150;3;200;Bruton et al., 2022
+GSE133130;Adult;5 months;Ventricle;NextSeq 550;Paired End;200;5;NA;Vivien et al., 2019
+GSE143346;Adult;6 months;Whole heart;HiSeq 4000;Paired End;150;6;NA;Shao et al., 2020
+GSE152389;Larvae;5 dpf;Ventricle;NextSeq 500;Paired End;40;4;10;Abrial et al., 2022
+GSE189934;Embryo;2 dpf;Whole heart;HiSeq 3000;Paired End;150;8;35-70;Huang et al., 2022
+GSE279246;Embryo;3 dpf;Whole heart;DNBSEQ-G400;Paired End;200;3;15;Doganli et al., 2024
+GSE79585;Embryo;2 dpf;Whole heart;HiSeq 2500;Single End;200;6;30;Steed et al., 2016
+GSE278040;Larvae;14 dpf;Whole heart;Novaseq X;Paired End;150;3;40;Vicente et al., 2025

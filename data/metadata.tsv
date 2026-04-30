@@ -1,0 +1,39 @@
+Sample	Set	Age	Tissue	Platform	Library	Length
+ERR6501833	E-MTAB-10860	Larvae	Whole heart	Novaseq 6000	Paired	150
+ERR6501834	E-MTAB-10860	Larvae	Whole heart	Novaseq 6000	Paired	150
+ERR6501829	E-MTAB-10860	Larvae	Whole heart	Novaseq 6000	Paired	150
+SRR9336405	GSE133130	Adult	Ventricle	Novaseq 6000	Paired	200
+SRR9336406	GSE133130	Adult	Ventricle	Novaseq 6000	Paired	200
+SRR9336407	GSE133130	Adult	Ventricle	Novaseq 6000	Paired	200
+SRR9336408	GSE133130	Adult	Ventricle	Novaseq 6000	Paired	200
+SRR9336409	GSE133130	Adult	Ventricle	Novaseq 6000	Paired	200
+SRR10813970	GSE143346	Adult	Whole heart	Hiseq 4000	Paired	150
+SRR10813971	GSE143346	Adult	Whole heart	Hiseq 4000	Paired	150
+SRR10813972	GSE143346	Adult	Whole heart	Hiseq 4000	Paired	150
+SRR10813973	GSE143346	Adult	Whole heart	Hiseq 4000	Paired	150
+SRR10813976	GSE143346	Adult	Whole heart	Hiseq 4000	Paired	150
+SRR10813977	GSE143346	Adult	Whole heart	Hiseq 4000	Paired	150
+SRR12005388	GSE152389	Larvae	Ventricle	Nextseq 500	Paired	40
+SRR12005389	GSE152389	Larvae	Ventricle	Nextseq 500	Paired	40
+SRR12005390	GSE152389	Larvae	Ventricle	Nextseq 500	Paired	40
+SRR12005391	GSE152389	Larvae	Ventricle	Nextseq 500	Paired	40
+SRR17085048	GSE189934	Embryo	Whole heart	Hiseq 3000	Paired	150
+SRR17085049	GSE189934	Embryo	Whole heart	Hiseq 3000	Paired	150
+SRR17085050	GSE189934	Embryo	Whole heart	Hiseq 3000	Paired	150
+SRR17085051	GSE189934	Embryo	Whole heart	Hiseq 3000	Paired	150
+SRR17085052	GSE189934	Embryo	Whole heart	Hiseq 3000	Paired	150
+SRR17085053	GSE189934	Embryo	Whole heart	Hiseq 3000	Paired	150
+SRR17085054	GSE189934	Embryo	Whole heart	Hiseq 3000	Paired	150
+SRR17085055	GSE189934	Embryo	Whole heart	Hiseq 3000	Paired	150
+SRR3290608	GSE79585	Embryo	Whole heart	Hiseq 2500	Single	200
+SRR3290609	GSE79585	Embryo	Whole heart	Hiseq 2500	Single	200
+SRR3290610	GSE79585	Embryo	Whole heart	Hiseq 2500	Single	200
+SRR3290611	GSE79585	Embryo	Whole heart	Hiseq 2500	Single	200
+SRR3290612	GSE79585	Embryo	Whole heart	Hiseq 2500	Single	200
+SRR3290613	GSE79585	Embryo	Whole heart	Hiseq 2500	Single	200
+SRR30947094	GSE279246	Embryo	Whole heart	DNBSEQ-G400	Paired	200
+SRR30947095	GSE279246	Embryo	Whole heart	DNBSEQ-G400	Paired	200
+SRR30947096	GSE279246	Embryo	Whole heart	DNBSEQ-G400	Paired	200
+Control_1	GSE278040	Larvae	Whole heart	Novaseq X	Paired	150
+Control_2	GSE278040	Larvae	Whole heart	Novaseq X	Paired	150
+Control_3	GSE278040	Larvae	Whole heart	Novaseq X	Paired	150
